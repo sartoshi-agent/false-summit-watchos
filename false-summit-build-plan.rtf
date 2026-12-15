@@ -1,0 +1,56 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2909
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;\f1\fnil\fcharset0 HelveticaNeue-Bold;\f2\fnil\fcharset0 .AppleSystemUIFontMonospaced-Regular;
+\f3\fnil\fcharset0 HelveticaNeue-Italic;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww10600\viewh7200\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\slleading60\pardirnatural\partightenfactor0
+
+\f0\fs20 \cf0 \'95 This is calculated from the level rather than the watch's step count, because wrist step counts aren't reliable if you hold the rails.\
+\'95 The watch's step count is still shown as its own metric.\
+\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\slleading60\pardirnatural\partightenfactor0
+
+\f1\b \cf0 Tests (Swift Testing):
+\f0\b0 \
+\'95 0% incline gives 0 m.\
+\'95 10% incline over 1 km gives \uc0\u8776  99.5 m.\
+\'95 Level 1 and level 25 give the expected rates.\
+\'95 Changing the setting mid-workout only affects time after the change.\
+\
+
+\f1\b 6. Build order
+\f0\b0 \
+1. Create the project, permissions and Health prompts. Confirm it builds.\
+2. Write the elevation math and its tests. Confirm the tests pass.\
+3. Build 
+\f2 WorkoutManager
+\f0 : permission request, session start/pause/end, live data.\
+4. Build the start screen and settings pickers, then the countdown.\
+5. Build the live metrics, controls and paging, plus always-on mode.\
+6. Build the summary and saving to Health.\
+7. Check it in the watch simulator with screenshots on each screen (the simulator produces fake heart rate and calorie data), plus a VoiceOver and Dynamic Type check.\
+\
+
+\f1\b 7. Choices I need from you (my recommended defaults)
+\f0\b0 \
+1. 
+\f1\b Maximum incline:
+\f0\b0  15% (common treadmill limit), or up to 30% for extra-steep treadmills? 
+\f3\i Recommend 15%.
+\f0\i0 \
+2. 
+\f1\b Stair stepper elevation:
+\f0\b0  calculate from the level (above), or from the watch's step count? 
+\f3\i Recommend the level
+\f0\i0 , since wrist step counts are unreliable on a stepper.\
+3. 
+\f1\b Changing the setting during a workout
+\f0\b0  with the Crown: include it? 
+\f3\i Recommend yes.
+\f0\i0 \
+4. 
+\f1\b iPhone companion app:
+\f0\b0  none, so the watch app stands alone? 
+\f3\i Recommend none.
+\f0\i0  The workouts still show up in the iPhone's Fitness and Health apps.}
